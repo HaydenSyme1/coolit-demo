@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- App icon: the Cool It! logo on the app's dark background, kept inside the safe zone for round masks. -->
+  <defs>
+    <radialGradient id="glow" cx="0.38" cy="0.5" r="0.55"><stop offset="0" stop-color="#be1522" stop-opacity="0.35"/><stop offset="1" stop-color="#be1522" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#06070c"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <svg x="86" y="145" width="340" height="221" viewBox="120 106 400 260">
+  <!-- Cool It! wordmark redrawn as vectors. The red "C" is a circle with a round bite taken out. -->
+  <defs>
+    <mask id="ib" maskUnits="userSpaceOnUse" x="120" y="106" width="400" height="260">
+      <rect x="120" y="106" width="400" height="260" fill="#fff"/>
+      <circle cx="331" cy="238.5" r="60" fill="#000"/>
+    </mask>
+  </defs>
+  <circle cx="250" cy="236" r="123" fill="#be1522" mask="url(#ib)"/>
+  <g fill="#fff">
+    <path fill-rule="evenodd" d="M329 208h15a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-15a8 8 0 0 1-8-8v-48a8 8 0 0 1 8-8Zm5 12v39h6v-39Z"/>
+    <path fill-rule="evenodd" d="M366 208h15a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-15a8 8 0 0 1-8-8v-48a8 8 0 0 1 8-8Zm5 12v39h6v-39Z"/>
+    <path d="M397 208h13v51h14v13h-27Z"/>
+    <path d="M444 208h13v64h-13Z"/>
+    <path d="M463 208h31v12h-9v52h-13v-52h-9Z"/>
+    <path d="M499 208h14v27l-2 19h-10l-2-19Z"/>
+    <rect x="500" y="259" width="13" height="13" rx="3"/>
+  </g>
+</svg>
+</svg>
